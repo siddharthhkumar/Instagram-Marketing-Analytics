@@ -35,3 +35,61 @@ Each row represents one Instagram reel with the following fields:
 - Engagement Rate
 
 **Engagement Rate Formula:**
+
+---
+
+## Key Performance Indicators (KPIs)
+- Total Views (Last 30 Days)
+- Total Views (All Posts)
+- Total Interactions
+- Followers
+- Net Follower Growth
+
+KPIs are displayed at the top of the dashboard to provide an instant performance summary.
+
+---
+
+##  Analysis & Visualizations
+The dashboard includes:
+- **Views by Reel** – compares reach across different reels
+- **Engagement Rate Comparison** – evaluates content quality independent of reach
+
+---
+
+##  Key Insights
+- Reels are the primary driver of reach and engagement.
+- Food and location-based content significantly outperforms personal content.
+- High-performing reels attract mostly non-followers, indicating strong discoverability.
+- Engagement rates remain strong even at higher view volumes.
+
+---
+
+##  Recommendations
+- Focus on short, context-rich reels (food, locations, experiences).
+- Optimize hooks and captions for non-followers.
+- Use engagement rate, not just views, to judge content success.
+- Replicate formats from top-performing reels.
+
+---
+
+## Tools Used
+- Google Sheets (Data cleaning, KPI calculation, dashboarding)
+
+---
+
+## Limitations
+- Small dataset focused on top-performing reels
+- Manual data extraction (no API)
+- Limited demographic segmentation
+
+---
+
+##  Access
+- Dashboard File: Uploaded in this repository
+- Google Sheets (View-only): *(add your link here)*
+
+---
+
+##  Author
+Siddharth Kumar
+
